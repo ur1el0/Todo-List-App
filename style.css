@@ -1,0 +1,88 @@
+* 
+{
+    font-family: monospace, Arial, sans-serif;
+    background-color: antiquewhite;
+    box-sizing: border-box;
+}
+
+body 
+{
+    margin: 0;
+    padding: 20px;
+    text-align: center;
+}
+
+#title 
+{
+    font-size: 2rem;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 20px;
+    background-color: white;
+}
+
+.task-form 
+{
+    margin-bottom: 20px;
+}
+
+#task-input 
+{
+    padding: 10px;
+    width: 80%;
+    font-weight: bold;
+    border-radius: 10px;
+    border: 1px solid gray;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.buttons 
+{
+    margin: 5px;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: hsla(43, 5%, 73%, 0.9);
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.buttons:hover 
+{
+    background-color: hsla(43, 5%, 73%, 0.6);
+}
+
+#task-list 
+{
+    list-style-type: none;
+    padding: 0;
+    margin: 20px auto;
+    width: 60%;
+    text-align: left;
+}
+
+#task-list li 
+{
+    background-color: white;
+    border: 1px solid gray;
+    border-radius: 10px;
+    padding: 10px;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.edit-btn, .delete-btn 
+{
+    margin-left: 5px;
+    border: none;
+    border-radius: 8px;
+    padding: 5px 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
